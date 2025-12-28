@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillCraft Technology | CSE Platform</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Scroll Progress -->
+<div id="progressBar"></div>
+
+<!-- Header -->
+<header class="header">
+  <div class="logo">SkillCraft<span>Technology</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#domains">Domains</a>
+    <a href="#about">About Us</a>
+    <a href="#testimonials">Students</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#faqs">FAQs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <canvas id="neurons"></canvas>
+  <div class="hero-content">
+    <h1>Computer Science Engineering Platform</h1>
+    <p>Learn • Build • Innovate • Get Placed</p>
+    <div class="hero-buttons">
+      <a class="btn magnetic" href="#domains">Explore Domains</a>
+      <a class="btn outline magnetic" href="#apply">Apply Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTERS -->
+<section class="stats reveal" id="counters">
+  <div class="counter-box reveal">
+    <h2 data-count="6">0</h2>
+    <p>Domains We Offer</p>
+  </div>
+  <div class="counter-box reveal">
+    <h2 data-count="100">0</h2>
+    <p>Projects</p>
+  </div>
+  <div class="counter-box reveal">
+    <h2 data-count="50">0</h2>
+    <p>Mentors</p>
+  </div>
+  <div class="counter-box reveal">
+    <h2 data-count="1000">0</h2>
+    <p>Students</p>
+  </div>
+</section>
+
+<!-- DOMAINS OFFERED -->
+<section id="domains" class="section reveal">
+  <h2>Domains We Offer</h2>
+  <div class="grid">
+    <div class="card tilt slide-in reveal">
+      Web Development <br>
+      <span class="domain-count" data-count="15">0</span> Projects
+      <i class="fas fa-code floating"></i>
+    </div>
+    <div class="card tilt slide-in reveal">
+      DSA <br>
+      <span class="domain-count" data-count="10">0</span> Projects
+      <i class="fas fa-project-diagram floating"></i>
+    </div>
+    <div class="card tilt slide-in reveal">
+      AI & ML <br>
+      <span class="domain-count" data-count="20">0</span> Projects
+      <i class="fas fa-robot floating"></i>
+    </div>
+    <div class="card tilt slide-in reveal">
+      Cloud Computing <br>
+      <span class="domain-count" data-count="12">0</span> Projects
+      <i class="fas fa-cloud floating"></i>
+    </div>
+    <div class="card tilt slide-in reveal">
+      DBMS <br>
+      <span class="domain-count" data-count="8">0</span> Projects
+      <i class="fas fa-database floating"></i>
+    </div>
+    <div class="card tilt slide-in reveal">
+      Cyber Security <br>
+      <span class="domain-count" data-count="5">0</span> Projects
+      <i class="fas fa-shield-alt floating"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT US -->
+<section id="about" class="section reveal">
+  <h2>About Us</h2>
+  <p>SkillCraft Technology is a CSE platform focused on providing learning resources, mentorship, and internship opportunities for students aiming to excel in computer science, AI, and software development. We help students build projects, enhance skills, and get placed in top companies.</p>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section reveal">
+  <h2>What Students Say About Us</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial-card reveal">
+      <p>"SkillCraft helped me land my first internship! The mentorship is top-notch."</p>
+      <h4>- Rohan, CSE Student</h4>
+    </div>
+    <div class="testimonial-card reveal">
+      <p>"The projects I built here boosted my portfolio. Highly recommended."</p>
+      <h4>- Priya, AI & ML Student</h4>
+    </div>
+    <div class="testimonial-card reveal">
+      <p>"I learned so much about DSA and Web Development. Amazing platform."</p>
+      <h4>- Arjun, CSE Student</h4>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section reveal">
+  <h2>Our Achievements</h2>
+  <div class="achievements-grid">
+    <div class="achievement-card reveal">
+      <i class="fas fa-trophy"></i>
+      <h3>1st in Hackathon</h3>
+      <p>Our students won national level hackathons in AI & Web Dev.</p>
+    </div>
+    <div class="achievement-card reveal">
+      <i class="fas fa-briefcase"></i>
+      <h3>500+ Internships</h3>
+      <p>Successfully placed students in top IT companies.</p>
+    </div>
+    <div class="achievement-card reveal">
+      <i class="fas fa-award"></i>
+      <h3>Certified Projects</h3>
+      <p>All projects are industry-approved and certified.</p>
+    </div>
+  </div>
+</section>
+
+<!-- APPLY / INTERNSHIP -->
+<section id="apply" class="section reveal">
+  <h2>Apply for Internship / Placement</h2>
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <textarea placeholder="Why do you want to join?" required></textarea>
+    <button class="btn animated-apply">Apply Now</button>
+  </form>
+</section>
+
+<!-- FAQs -->
+<section id="faqs" class="section reveal">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <p class="question">What is SkillCraft Technology?</p>
+    <p class="answer">SkillCraft Technology is a CSE learning platform for students to learn, build projects, and get mentorship.</p>
+  </div>
+  <div class="faq-item">
+    <p class="question">How to apply for internships?</p>
+    <p class="answer">Fill the "Apply Now" form in the Apply section and our team will contact you.</p>
+  </div>
+  <div class="faq-item">
+    <p class="question">Do you provide mentorship?</p>
+    <p class="answer">Yes! Our mentors guide students throughout their projects and learning journey.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <h2>Contact Us</h2>
+  <p>Email: contact@skillcrafttech.com</p>
+  <p>Phone: +91 9876543210</p>
+</section>
+
+<!-- Footer -->
+<footer>
+  © <span id="year"></span> SkillCraft Technology
+</footer>
+
+<!-- Back to Top -->
+<button id="topBtn"><i class="fas fa-arrow-up"></i></button>
+
+<!-- Custom Cursor -->
+<div class="cursor"></div>
+
+<!-- Section Indicator -->
+<div class="section-indicator">
+  <span data-target="#home" data-title="Home"></span>
+  <span data-target="#counters" data-title="Stats"></span>
+  <span data-target="#domains" data-title="Domains"></span>
+  <span data-target="#about" data-title="About Us"></span>
+  <span data-target="#testimonials" data-title="Students"></span>
+  <span data-target="#achievements" data-title="Achievements"></span>
+  <span data-target="#faqs" data-title="FAQs"></span>
+  <span data-target="#apply" data-title="Apply"></span>
+  <span data-target="#contact" data-title="Contact"></span>
+</div>
+
+<!-- AI Chat Widget -->
+<div class="ai-chat">
+  <div class="chat-toggle"><i class="fas fa-robot"></i></div>
+  <div class="chat-box">
+    <div class="chat-header">AI Assistant</div>
+    <div class="chat-messages"></div>
+    <form class="chat-form">
+      <input type="text" placeholder="Type your question..." required>
+      <button type="submit"><i class="fas fa-paper-plane"></i></button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
